@@ -43,6 +43,4 @@ Sou desenvolvedor full-stack com foco em back-end, amante de Java, da causa open
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-black?style=flat-square&logo=github&logoColor=white)
 
-### Contato
 
-[LinkedIn](https://www.linkedin.com/in/euvictordev/)
